@@ -1,1 +1,1 @@
-[data](./data/stock-prices-example.csv)Welcome to the influxdb-client-python wiki!
+[stock-prices-example.csv](./data/stock-prices-example.csv)
